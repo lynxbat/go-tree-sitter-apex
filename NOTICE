@@ -1,0 +1,6 @@
+parser.c and tree_sitter/ headers are generated from tree-sitter-sfapex
+https://github.com/aheber/tree-sitter-sfapex
+Copyright (c) 2012 Anthony Heber — MIT License
+
+The generated parser code is redistributed under the terms of the
+tree-sitter-sfapex MIT license. See the upstream repository for details.
